@@ -1,0 +1,35 @@
+# Saagnik Mondal
+
+> AI engineer · LLMs, retrieval, on-device vision. B.Tech CSE · JGEC · Class of 2027. Open to 2027 AI engineering internships and full-time roles.
+
+Every number below is real, from the project’s own files and evaluations; model results are on data the model did not train on.
+
+## Research
+- Calibrated Tropical Disease Diagnosis: A Multi-Layer Framework with Explainability and Temporal Reasoning. Lead author, National Conference on Advanced Computing in Sustainable Development, 2025 (Accepted). Results: 1.02% gap between how sure it says it is and how often it is right; 89.96% right on 1,635 patients it had not seen; 100% no mistakes on malaria, dengue and typhoid.
+- An Empirical Study of Cross-Encoder Reranking for Evidence-Grounded Retrieval-Augmented Generation. Co-author, ICRCICN, 2027 (Submitted). Does an extra “double-check” step make AI answers stick to their sources? A study from our JGEC team. In my own tests, the answer depended on the data.
+
+## Projects
+- A chatbot that checks its own answers (LLMs · RAG · JGEC team project, 2026): AI chatbots sometimes make things up. Our team built one that double-checks every sentence before you see it. Headline: 7 / 8 made-up answers caught.
+- Teaching AI search to find the right thing (LLMs · Retrieval · Evaluation, 2026): Before an AI can answer, it has to find the right information. I built a fair test of which ways of searching actually work. Headline: 54% answered, about 84% right. Code: https://github.com/Saagnik-Mondal/ragbench
+- Video calls between Deaf and hearing people (Computer vision · On-device AI, 2026): Many Deaf people in India use Indian Sign Language, and most hearing people don’t know it. I built a video call that translates between them, live. Headline: 79.3% right on people it never saw.
+- Stopping an AI assistant from being tricked (AI agents · Security · Open source, 2026): Odysseus is a free AI assistant that can use your files and the web. I found a way a web page could trick it, and fixed it. Headline: 6 problems reported, 2 serious. Code: https://github.com/Saagnik-Mondal/odysseus-fixed
+- An AI that notices when it gets worse (MLOps · Production ML, 2026): AI models get worse over time, because the world changes. This one watches itself and keeps itself up to date. Headline: 16 live dashboard panels. Code: https://github.com/Saagnik-Mondal/ai-platform
+
+## Other systems
+- leakcheck (Evaluation · Open source): A tool that catches the mistakes that make a model look better than it is, like test data that is already in the training set. Code: https://github.com/Saagnik-Mondal/leakcheck
+- Fraud & mule-account detection (Machine learning · Finance): Finds fraud in bank accounts, and explains every flag. A column that gave the answer away was caught and removed first. Code: https://github.com/Saagnik-Mondal/-Detection-of-Suspicious-Transactions-and-Mule-Accounts
+- Smart Buddy (Local LLM · Voice): An Amazon Echo that answers from an LLM running on my own Mac, with web search and memory for follow-ups.
+
+## Experience
+- Lead Researcher, Medical AI, Independent research · JGEC (Jun 2024 – Dec 2025). Merged five clinical datasets into 10,895 unique rows, removing 7,368 duplicates that inflated results. Built and calibrated the diagnosis model (89.96% accuracy, 1.02% ECE) and wrote the accepted paper.
+- Project Manager Intern, Pehchaan The Street School · Remote (Jun 2025 – Aug 2025). Tracked timelines and volunteer performance across centers; wrote impact reports that guided program decisions.
+
+## Education
+- B.Tech, Computer Science & Engineering, Jalpaiguri Government Engineering College (2023 – 2027)
+- Certification Program in AI & ML, Vishlesan i-Hub, IIT Patna, with Masai · Certificate of Excellence in Evaluation (2025 – 2026)
+
+## Contact
+- Email: sm2744@cse.jgec.ac.in
+- GitHub: https://github.com/Saagnik-Mondal
+- LinkedIn: https://www.linkedin.com/in/saagnik-mondal/
+- Machine-readable CV: https://www.saagnik-mondal.me/cv.json

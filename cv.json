@@ -1,0 +1,255 @@
+{
+  "name": "Saagnik Mondal",
+  "role": "AI engineer · LLMs, retrieval, on-device vision",
+  "education": [
+    {
+      "title": "B.Tech, Computer Science & Engineering",
+      "org": "Jalpaiguri Government Engineering College",
+      "period": "2023 – 2027"
+    },
+    {
+      "title": "Certification Program in AI & ML",
+      "org": "Vishlesan i-Hub, IIT Patna, with Masai · Certificate of Excellence in Evaluation",
+      "period": "2025 – 2026"
+    }
+  ],
+  "status": "Open to 2027 AI engineering internships and full-time roles",
+  "contact": {
+    "email": "sm2744@cse.jgec.ac.in",
+    "github": "https://github.com/Saagnik-Mondal",
+    "linkedin": "https://www.linkedin.com/in/saagnik-mondal/",
+    "site": "https://www.saagnik-mondal.me"
+  },
+  "publications": [
+    {
+      "title": "Calibrated Tropical Disease Diagnosis: A Multi-Layer Framework with Explainability and Temporal Reasoning",
+      "authors": "Saagnik Mondal, et al.",
+      "venue": "National Conference on Advanced Computing in Sustainable Development",
+      "year": "2025",
+      "status": "Accepted",
+      "role": "Lead author",
+      "abstract": "An AI that suggests which tropical disease a patient may have from their symptoms, and is honest about how sure it is. When it says it is 90% sure, it should be right about 9 times in 10, and it explains every answer.",
+      "results": [
+        {
+          "value": "1.02%",
+          "label": "gap between how sure it says it is and how often it is right"
+        },
+        {
+          "value": "89.96%",
+          "label": "right on 1,635 patients it had not seen"
+        },
+        {
+          "value": "100%",
+          "label": "no mistakes on malaria, dengue and typhoid"
+        }
+      ]
+    },
+    {
+      "title": "An Empirical Study of Cross-Encoder Reranking for Evidence-Grounded Retrieval-Augmented Generation",
+      "authors": "Co-author",
+      "venue": "ICRCICN",
+      "year": "2027",
+      "status": "Submitted",
+      "role": "Co-author",
+      "abstract": "Does an extra “double-check” step make AI answers stick to their sources? A study from our JGEC team. In my own tests, the answer depended on the data.",
+      "results": []
+    }
+  ],
+  "projects": [
+    {
+      "title": "A chatbot that checks its own answers",
+      "kind": "LLMs · RAG · JGEC team project",
+      "year": "2026",
+      "summary": "AI chatbots sometimes make things up. Our team built one that double-checks every sentence before you see it.",
+      "headline": "7 / 8 made-up answers caught",
+      "results": [
+        "7 / 8: made-up answers caught in a test. It is sometimes too careful, so that is what we are fixing next."
+      ],
+      "stack": [
+        "LangGraph",
+        "Ollama",
+        "Groq",
+        "Gemini",
+        "FastAPI"
+      ],
+      "code": "Team project at JGEC"
+    },
+    {
+      "title": "Teaching AI search to find the right thing",
+      "kind": "LLMs · Retrieval · Evaluation",
+      "year": "2026",
+      "summary": "Before an AI can answer, it has to find the right information. I built a fair test of which ways of searching actually work.",
+      "headline": "54% answered, about 84% right",
+      "results": [
+        "54%: of questions answered, about 84% of them right. Before, only 15.7%. It learned to say “I don’t know”."
+      ],
+      "stack": [
+        "Python",
+        "Embeddings",
+        "Rerankers",
+        "FastAPI"
+      ],
+      "code": "https://github.com/Saagnik-Mondal/ragbench"
+    },
+    {
+      "title": "Video calls between Deaf and hearing people",
+      "kind": "Computer vision · On-device AI",
+      "year": "2026",
+      "summary": "Many Deaf people in India use Indian Sign Language, and most hearing people don’t know it. I built a video call that translates between them, live.",
+      "headline": "79.3% right on people it never saw",
+      "results": [
+        "79.3%: right on people it had never seen, across 262 signs. It runs in the browser; no video leaves your device."
+      ],
+      "stack": [
+        "PyTorch",
+        "MediaPipe",
+        "ONNX",
+        "Whisper"
+      ],
+      "code": "Code private for now"
+    },
+    {
+      "title": "Stopping an AI assistant from being tricked",
+      "kind": "AI agents · Security · Open source",
+      "year": "2026",
+      "summary": "Odysseus is a free AI assistant that can use your files and the web. I found a way a web page could trick it, and fixed it.",
+      "headline": "6 problems reported, 2 serious",
+      "results": [
+        "6: problems written up in a full report for the project, 2 of them serious."
+      ],
+      "stack": [
+        "Prompt injection",
+        "Threat modelling",
+        "Ollama"
+      ],
+      "code": "https://github.com/Saagnik-Mondal/odysseus-fixed"
+    },
+    {
+      "title": "An AI that notices when it gets worse",
+      "kind": "MLOps · Production ML",
+      "year": "2026",
+      "summary": "AI models get worse over time, because the world changes. This one watches itself and keeps itself up to date.",
+      "headline": "16 live dashboard panels",
+      "results": [
+        "16: live dashboard panels watch every decision the fraud model makes."
+      ],
+      "stack": [
+        "FastAPI",
+        "LightGBM",
+        "MLflow",
+        "Grafana",
+        "Docker"
+      ],
+      "code": "https://github.com/Saagnik-Mondal/ai-platform"
+    }
+  ],
+  "other_systems": [
+    {
+      "title": "leakcheck",
+      "kind": "Evaluation · Open source",
+      "summary": "A tool that catches the mistakes that make a model look better than it is, like test data that is already in the training set.",
+      "stack": [
+        "Python",
+        "Pandas",
+        "pytest"
+      ],
+      "code": "https://github.com/Saagnik-Mondal/leakcheck"
+    },
+    {
+      "title": "Fraud & mule-account detection",
+      "kind": "Machine learning · Finance",
+      "summary": "Finds fraud in bank accounts, and explains every flag. A column that gave the answer away was caught and removed first.",
+      "stack": [
+        "XGBoost",
+        "SHAP",
+        "Pandas"
+      ],
+      "code": "https://github.com/Saagnik-Mondal/-Detection-of-Suspicious-Transactions-and-Mule-Accounts"
+    },
+    {
+      "title": "Smart Buddy",
+      "kind": "Local LLM · Voice",
+      "summary": "An Amazon Echo that answers from an LLM running on my own Mac, with web search and memory for follow-ups.",
+      "stack": [
+        "Ollama",
+        "Qwen3 4B",
+        "Python"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Lead Researcher, Medical AI",
+      "org": "Independent research · JGEC",
+      "period": "Jun 2024 – Dec 2025",
+      "points": [
+        "Merged five clinical datasets into 10,895 unique rows, removing 7,368 duplicates that inflated results.",
+        "Built and calibrated the diagnosis model (89.96% accuracy, 1.02% ECE) and wrote the accepted paper."
+      ]
+    },
+    {
+      "role": "Project Manager Intern",
+      "org": "Pehchaan The Street School · Remote",
+      "period": "Jun 2025 – Aug 2025",
+      "points": [
+        "Tracked timelines and volunteer performance across centers; wrote impact reports that guided program decisions."
+      ]
+    }
+  ],
+  "toolkit": {
+    "llms & rag": [
+      "RAG",
+      "Hybrid search (BM25 + embeddings)",
+      "Cross-encoder reranking",
+      "Claim verification (NLI)",
+      "LangGraph",
+      "Ollama",
+      "Groq & Gemini APIs"
+    ],
+    "agents & safety": [
+      "Prompt-injection review",
+      "Tool permissions",
+      "Threat modelling"
+    ],
+    "models": [
+      "PyTorch",
+      "TensorFlow",
+      "scikit-learn",
+      "XGBoost",
+      "LightGBM",
+      "SHAP"
+    ],
+    "vision & on-device": [
+      "MediaPipe",
+      "ONNX",
+      "Whisper",
+      "Vosk"
+    ],
+    "evaluation": [
+      "nDCG, MRR, recall",
+      "Calibration (ECE)",
+      "Cross-validation",
+      "Leakage audits",
+      "A/B test design"
+    ],
+    "mlops": [
+      "FastAPI",
+      "Docker",
+      "MLflow",
+      "Evidently",
+      "Prometheus",
+      "Grafana",
+      "PostgreSQL",
+      "GitHub Actions",
+      "pytest"
+    ],
+    "data": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "DuckDB"
+    ]
+  },
+  "note": "Every number is a real result from the project’s own evaluation."
+}
